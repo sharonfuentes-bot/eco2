@@ -1,0 +1,56 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+background:#dff7dd;
+}
+
+header{
+background:#5b5b5b;
+padding:15px;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+section{
+width:90%;
+margin:30px auto;
+padding:20px;
+background:#c8f3c5;
+border-radius:10px;
+}
+
+.tarjetas,
+.galeria,
+.noticias{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card,
+article{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+img{
+width:100%;
+border-radius:8px;
+}
